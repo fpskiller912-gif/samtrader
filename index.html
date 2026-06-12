@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trading Website</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#07150d;
+color:white;
+}
+
+
+header{
+height:90px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 50px;
+background:#fff;
+color:#111;
+}
+
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#16b52c;
+}
+
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:#111;
+font-weight:bold;
+}
+
+
+.btn{
+background:#19b52a;
+color:white;
+padding:15px 25px;
+border-radius:8px;
+text-decoration:none;
+}
+
+
+.hero{
+
+height:700px;
+
+background:
+linear-gradient(
+90deg,
+rgba(0,30,10,.9),
+rgba(0,0,0,.2)
+),
+url("https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3")
+center/cover;
+
+
+display:flex;
+align-items:center;
+
+padding-left:80px;
+
+}
+
+
+.content{
+max-width:550px;
+}
+
+
+.small{
+color:#22d634;
+font-weight:bold;
+}
+
+
+h1{
+
+font-size:65px;
+margin:25px 0;
+
+}
+
+
+p{
+
+font-size:20px;
+line-height:1.5;
+
+}
+
+
+
+.card{
+
+position:absolute;
+
+right:100px;
+bottom:130px;
+
+background:white;
+color:black;
+
+padding:25px;
+border-radius:15px;
+
+}
+
+
+
+.whatsapp{
+
+position:fixed;
+bottom:25px;
+right:25px;
+
+background:#25d366;
+padding:18px;
+border-radius:50%;
+
+font-size:25px;
+
+}
+
+
+
+.market{
+
+position:absolute;
+top:15px;
+right:250px;
+
+color:white;
+
+}
+
+
+
+@media(max-width:900px){
+
+nav{
+display:none;
+}
+
+.hero{
+padding:30px;
+}
+
+h1{
+font-size:40px;
+}
+
+.card{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+
+<div class="logo">
+🐂 BullTrade
+</div>
+
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">Markets</a>
+
+<a href="#">Trading</a>
+
+<a href="#">Education</a>
+
+<a href="#">About</a>
+
+<a href="#">Contact</a>
+
+<a class="btn" href="#">
+Buy Funded Acc
+</a>
+
+
+</nav>
+
+
+<div class="market">
+
+🟢 Market Open -
+<span id="timer"></span>
+
+</div>
+
+
+</header>
+
+
+
+
+
+<section class="hero">
+
+
+<div class="content">
+
+
+<div class="small">
+RISK FREE TRADING EXPERIENCE
+</div>
+
+
+<h1>
+
+New to Forex?
+<br>
+
+Start with a Free
+<br>
+
+Demo Account!
+
+</h1>
+
+
+<p>
+
+Learn trading with demo account and experience real market conditions before investing.
+
+</p>
+
+
+<br>
+
+
+<a class="btn">
+
+TRY DEMO TRADING
+
+</a>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+⭐ ⭐ ⭐ ⭐ ⭐
+
+<h3>
+4.9 Rating
+</h3>
+
+<p>
+From 1.2 Million Traders
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<a class="whatsapp"
+href="https://wa.me/0000000000">
+
+☎
+
+</a>
+
+
+
+
+
+<script>
+
+
+let closeTime =
+new Date().getTime()+19800000;
+
+
+setInterval(()=>{
+
+
+let now=new Date().getTime();
+
+
+let diff=closeTime-now;
+
+
+
+let h=Math.floor(diff/(1000*60*60));
+
+let m=Math.floor(
+(diff%(1000*60*60))/(1000*60)
+);
+
+
+document.getElementById("timer").innerHTML=
+"Closes in "+h+"H "+m+"M";
+
+
+},1000);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
